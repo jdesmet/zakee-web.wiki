@@ -1,5 +1,3 @@
-## Configuration
-
 The following is the list of configuration files that require attention:
 
 * WEB-INF/web.xml
