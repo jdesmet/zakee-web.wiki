@@ -1,5 +1,3 @@
-## CDI
-
 The latest specification is CDI 1.2 ([JSR-346](https://jcp.org/aboutJava/communityprocess/mrel/jsr346/index.html)). 
 Because the Reference Implementation used is that of Weld, I thought it to be 
 convenient to use Weld as well. A quick check in the [Weld Documentation](https://docs.jboss.org/weld/reference/latest/en-US/html/environments.html#_tomcat) confirms 
