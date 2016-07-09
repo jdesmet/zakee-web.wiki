@@ -5,7 +5,7 @@ Keeping our goals in mind of simplicity and starting from a plain vanilla Tomcat
 | [CDI](CDI) | 1.2 | Weld 2.3.2 |
 | [JSF](JavaServer Faces) | 2.2 | GlassFish Mojarra 2.2.12 |
 | Bean Validation | 1.1.0 ([JSR303](http://www.jcp.org/en/jsr/summary?id=303)) | Hibernate Validator 5.2.3 |
-| JAX-RS | 2.0.1 (javax.ws.rs-api) | Jersey 2.22.1 (JDK7 or later) |
+| [JAX-RS](JAX RS) | 2.0.1 (javax.ws.rs-api) | Jersey 2.22.1 (JDK7 or later) |
 
 This means that the most notable absence is JPA and JTA. Also at this point integration between CDI and JAX-RS
 is somewhat broken, as enabling integration between the two causes the JAX-RS injectin annotations to be broken,
