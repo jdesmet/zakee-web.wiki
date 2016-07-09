@@ -19,3 +19,10 @@ independent of support offered by the vendor of the server.
 However we are not completely on our own in choosing the implementation. We still 
 need to validate that the implementations will work with Tomcat. That also means 
 choosing [which version of Tomcat](Tomcat) to use.
+
+We will also consider additional JSF Extensions:
+
+* BootFaces
+* PrimeFaces
+
+Both will provide a wide spectrum of custom tags for better layout and html element support, including ajax elements.
