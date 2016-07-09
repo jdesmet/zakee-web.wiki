@@ -18,4 +18,4 @@ independent of support offered by the vendor of the server.
 
 However we are not completely on our own in choosing the implementation. We still 
 need to validate that the implementations will work with Tomcat. That also means 
-choosing which version of Tomcat to use.
+choosing [which version of Tomcat](Tomcat) to use.
