@@ -64,3 +64,4 @@ To solve, the `server.xml` will have to be modified by including in the Connecto
 />
 ```
 
+To learn more about this issue, you can refer to [a posting made on StackOverflow](http://stackoverflow.com/a/38277506/744133).
