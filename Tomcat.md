@@ -3,6 +3,8 @@ Specification ([JSR-340](https://jcp.org/aboutJava/communityprocess/final/jsr340
 This is what I am going to employ as my servlet container. I could have chosen 
 Jetty as well.
 
+# Included Specifications
+
 Base Tomcat basically is just a Servlet Container with support for Servlets and 
 JSP. No included JEE Features like CDI, JSF. 
 
