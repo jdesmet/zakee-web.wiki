@@ -45,3 +45,20 @@ be packaged as part of the war, and allow us to use the server-side libraries.
 Note however that with this javaee-web-api inclusion, we included probably too much. 
 To avoid errors after deploying, you might narrow down the compile time libraries a 
 little better for the libraries that will be available server side. This is what follows.
+
+# Tomcat 8.5.3 and NetBeans
+
+Since Tomcat 8.5.3 is out, there is a known integration problem with NetBeans.
+
+To solve, the `server.xml` will have to be modified by including in the Connector element for HTTP/1.1 the following attribute: `server=Apache-Coyote/1.1`. Below an example:
+
+```xml
+<Connector
+  connectionTimeout="20000"
+  port="8080"
+  protocol="HTTP/1.1"
+  redirectPort="8443"
+  server="Apache-Coyote/1.1"
+/>
+```
+
