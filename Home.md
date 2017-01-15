@@ -1,4 +1,4 @@
-Keeping our goals in mind of simplicity and starting from a plain vanilla Tomcat 8.0.x install, we will add in following JEE support.
+Keeping our goals in mind of simplicity and starting from a plain vanilla Tomcat 8.5.x install, we will add in following JEE support.
 
 | JEE Spec | Specification (API) | Implementation (SPI) |
 |----------|---------------------|----------------------|
